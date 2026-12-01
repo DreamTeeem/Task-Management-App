@@ -1,0 +1,45 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #243b63;
+}
+
+form, #task-section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #243b63;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #365b96;
+}
+
+#task-list li {
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: #eef2f7;
+  border-radius: 5px;
+}
